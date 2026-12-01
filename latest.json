@@ -1,27 +1,29 @@
 {
-  "version": "1.7.15",
-  "date": "2026-10-21",
-  "notes": [],
+  "version": "1.7.16",
+  "date": "2026-12-01",
+  "notes": [
+    "기능 개선: 버전 기록을 기능 추가·기능 개선·버그 수정으로 요약해 표시"
+  ],
   "assets": {
     "darwin-amd64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.15/nila-1.7.15-macos-x64.zip",
-      "sha256": "fe93eea4037ed7b7894b536166f9da46e10e77a778f6cbfdbe640dceccc9ec69",
-      "size": 4771055
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-1.7.16-macos-x64.zip",
+      "sha256": "c37ea20f67dad34389828969a5d11b946017c425002325463c239f1ad2672078",
+      "size": 4761926
     },
     "darwin-arm64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.15/nila-1.7.15-macos-arm64.zip",
-      "sha256": "1730928995cafed21b821f2a58ba95911362a81b4714d520dc4324cbc674caf5",
-      "size": 4441666
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-1.7.16-macos-arm64.zip",
+      "sha256": "ebdd85c5eecd7260edab5cb81cde618578a8849998a2b2a22ddc232dc5e698ce",
+      "size": 4433272
     },
     "windows-amd64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.15/nila-windows-x64.exe",
-      "sha256": "181c4e89d6b955b722b0c8d92bd19d94dcddce7a8bf0f54b3220d95b4dbc3b67",
-      "size": 11214848
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-windows-x64.exe",
+      "sha256": "dbc77003eb7958fd871d8cf5c5e4b0d87ae1a19b968a871c28443ab57a684e28",
+      "size": 11193344
     },
     "windows-arm64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.15/nila-windows-arm64.exe",
-      "sha256": "0e7e9b5ee12a747f2394d5c0d3ddd080d19dfed5de8d909a1b040068f86afb54",
-      "size": 10264576
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-windows-arm64.exe",
+      "sha256": "3e20526a927291befbdb55fe5dddaa91ef5fb64912c613f90de54300b7e88ce4",
+      "size": 10243584
     }
   }
 }
