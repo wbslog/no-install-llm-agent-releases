@@ -13,21 +13,59 @@
 
 ---
 
-## ⬇ Download · 다운로드
+## ⬇ Download & Run · 다운로드 및 실행
 
-| Platform · 플랫폼 | File · 파일 |
+> [!IMPORTANT]
+> **설치 과정이 없습니다. 파일 하나를 받아 실행하면 끝입니다.**
+> **No installer. Download one file and run it.**
+
+### 🪟 Windows
+
+| 내 PC · Your PC | 받을 파일 · Download |
 |---|---|
-| **Windows x64** | [nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-windows-x64.exe) |
-| Windows ARM64 | [nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-windows-arm64.exe) |
-| **macOS Apple Silicon (M1–M4)** | [nila-1.7.16-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-1.7.16-macos-arm64.zip) |
-| macOS Intel | [nila-1.7.16-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-1.7.16-macos-x64.zip) |
+| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-windows-x64.exe)** |
+| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-windows-arm64.exe) |
 
-- **Windows** — Save the exe anywhere and double-click. If SmartScreen appears: *More info → Run anyway*.
-  받은 exe를 원하는 폴더에 두고 실행하세요. SmartScreen 경고 시 **추가 정보 → 실행**.
-- **macOS** — Unzip and open `nila.app`. If Gatekeeper blocks it: `xattr -cr nila.app` (or right-click → Open).
-  압축을 풀고 `nila.app` 실행. 차단되면 터미널에서 `xattr -cr nila.app` 또는 우클릭 → 열기.
-- **Auto update · 자동 업데이트** — Once installed, nila checks this repository on every start and updates itself.
-  한 번 실행한 뒤에는 시작할 때마다 이 저장소를 확인해 스스로 최신 버전으로 업데이트합니다.
+1. **다운로드** — 위 링크를 눌러 exe를 받습니다. · Download the exe.
+2. **원하는 폴더에 저장** — 바탕 화면, 문서, USB 어디든 됩니다. 설정·대화는 exe 옆 `nila_data` 폴더에 저장됩니다. · Put it in any folder; data is kept in `nila_data` next to it.
+3. **더블클릭으로 실행** — 끝입니다. · Double-click to run.
+
+> [!WARNING]
+> **"Windows의 PC 보호" (SmartScreen) 창이 뜨면 → `추가 정보` → `실행`** 을 누르세요. 처음 한 번만 필요합니다.
+> If SmartScreen appears: **More info → Run anyway** (first run only).
+
+### 🍎 macOS
+
+| 내 Mac · Your Mac | 받을 파일 · Download |
+|---|---|
+| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.7.16-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-1.7.16-macos-arm64.zip)** |
+| Intel Mac | [⬇ nila-1.7.16-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.7.16/nila-1.7.16-macos-x64.zip) |
+
+> 내 Mac 확인 ·  메뉴 → **이 Mac에 관하여** → `칩: Apple M…` 이면 Apple Silicon, `프로세서: Intel…` 이면 Intel
+> Check:  menu → **About This Mac** — `Chip: Apple M…` = Apple Silicon, `Processor: Intel…` = Intel
+
+1. **다운로드** — 내 Mac에 맞는 zip을 받습니다. · Download the zip for your Mac.
+2. **압축 풀기** — zip을 더블클릭하면 `nila.app` 이 나옵니다. 원하는 폴더로 옮기세요. · Unzip to get `nila.app`.
+3. **보안 차단 해제 (처음 한 번)** — 터미널을 열고 `nila.app` 이 있는 폴더에서 아래 명령을 실행합니다. · Clear the download quarantine once, in Terminal:
+
+   ```sh
+   xattr -cr nila.app
+   ```
+
+4. **`nila.app` 더블클릭으로 실행** — 끝입니다. · Double-click `nila.app`.
+
+> [!WARNING]
+> **3번을 건너뛰면 "확인되지 않은 개발자" 경고로 열리지 않습니다.** 터미널 대신 **시스템 설정 → 개인정보 보호 및 보안 → `그래도 열기`** 로도 풀 수 있습니다.
+> Without step 3 macOS blocks the app ("unidentified developer"). Alternative: **System Settings → Privacy & Security → Open Anyway**.
+
+### 🔄 실행한 뒤 · After the first run
+
+- **자동 업데이트** — 시작할 때마다 이 저장소를 확인해 스스로 최신 버전으로 바뀝니다. 다시 받을 필요가 없습니다.
+  **Auto update** — nila checks this repository on every start and updates itself.
+- **처음 할 일** — 좌측 하단 **설정 → LLM 설정 → + 추가** 에서 사용할 LLM을 등록한 뒤, 입력창 위에서 작업 폴더를 고르고 대화를 시작합니다.
+  **First step** — add an LLM connection in **Settings → LLM**, pick a work folder, then start chatting.
+- **삭제** — exe(또는 `nila.app`)와 `nila_data` 폴더를 지우면 됩니다. 다른 곳에 남는 것이 없습니다.
+  **Uninstall** — delete the exe (or `nila.app`) and the `nila_data` folder.
 
 ---
 
