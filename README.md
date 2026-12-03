@@ -143,6 +143,17 @@ Gemini 계정 로그인은 Node.js가 없으면 휴대용 Node.js를 자동으�
 
 ---
 
+## License · 라이선스
+
+> [!CAUTION]
+> **역공학(리버스 엔지니어링) · 역컴파일 · 역어셈블(역분해) 금지**
+> nila는 무료로 사용할 수 있지만, 어떤 도구나 방법으로든 실행 파일을 역공학·역컴파일·역어셈블하거나 소스 코드·내부 구조를 추출하는 행위, 수정·변조하는 행위를 금지합니다.
+> **No reverse engineering, decompiling or disassembling.** nila is free to use, but you may not reverse engineer, decompile, disassemble, extract the source or internals of, or modify the executables by any tool or method.
+
+전문 · Full text: **[LICENSE.md](LICENSE.md)** — Copyright © 2026 Shin Do Yeon (신도연). All rights reserved.
+
+---
+
 ## Version history · 버전 기록
 
 ### v1.7.16 (2026-12-01)
