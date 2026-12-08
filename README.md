@@ -7,7 +7,7 @@
 **One file. Any LLM. Your whole PC.**
 **파일 하나로, 원하는 LLM으로, 내 PC의 실제 작업까지.**
 
-`v1.9.0` · 2026-12-08 · Windows x64 / ARM64 · macOS Apple Silicon / Intel
+`v1.9.1` · 2026-12-08 · Windows x64 / ARM64 · macOS Apple Silicon / Intel
 
 </div>
 
@@ -23,8 +23,8 @@
 
 | 내 PC · Your PC | 받을 파일 · Download |
 |---|---|
-| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-windows-x64.exe)** |
-| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-windows-arm64.exe) |
+| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.1/nila-windows-x64.exe)** |
+| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.1/nila-windows-arm64.exe) |
 
 1. **다운로드** — 위 링크를 눌러 exe를 받습니다. · Download the exe.
 2. **원하는 폴더에 저장** — 바탕 화면, 문서, USB 어디든 됩니다. 설정·대화는 exe 옆 `nila_data` 폴더에 저장됩니다. · Put it in any folder; data is kept in `nila_data` next to it.
@@ -38,8 +38,8 @@
 
 | 내 Mac · Your Mac | 받을 파일 · Download |
 |---|---|
-| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.9.0-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-1.9.0-macos-arm64.zip)** |
-| Intel Mac | [⬇ nila-1.9.0-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-1.9.0-macos-x64.zip) |
+| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.9.1-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.1/nila-1.9.1-macos-arm64.zip)** |
+| Intel Mac | [⬇ nila-1.9.1-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.1/nila-1.9.1-macos-x64.zip) |
 
 > 내 Mac 확인 ·  메뉴 → **이 Mac에 관하여** → `칩: Apple M…` 이면 Apple Silicon, `프로세서: Intel…` 이면 Intel
 > Check:  menu → **About This Mac** — `Chip: Apple M…` = Apple Silicon, `Processor: Intel…` = Intel
@@ -155,6 +155,12 @@ Gemini 계정 로그인은 Node.js가 없으면 휴대용 Node.js를 자동으�
 ---
 
 ## Version history · 버전 기록
+
+### v1.9.1 (2026-12-08)
+
+- 기능 개선: 토큰 사용량 기본 접힘·'사용량 00%' 표시, 컨텍스트 옆 5시간 사용량 막대
+- 기능 개선: LLM 설정에서 서비스별 입력·모델 목록 표시, 안내는 맨 아래로 이동
+- 기능 추가: 설정을 저장하지 않고 닫을 때 저장 안내와 확인 창 표시
 
 ### v1.9.0 (2026-12-08)
 
