@@ -7,7 +7,7 @@
 **One file. Any LLM. Your whole PC.**
 **파일 하나로, 원하는 LLM으로, 내 PC의 실제 작업까지.**
 
-`v1.9.2` · 2026-12-08 · Windows x64 / ARM64 · macOS Apple Silicon / Intel
+`v1.9.3` · 2026-12-08 · Windows x64 / ARM64 · macOS Apple Silicon / Intel
 
 </div>
 
@@ -23,8 +23,8 @@
 
 | 내 PC · Your PC | 받을 파일 · Download |
 |---|---|
-| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-windows-x64.exe)** |
-| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-windows-arm64.exe) |
+| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-windows-x64.exe)** |
+| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-windows-arm64.exe) |
 
 1. **다운로드** — 위 링크를 눌러 exe를 받습니다. · Download the exe.
 2. **원하는 폴더에 저장** — 바탕 화면, 문서, USB 어디든 됩니다. 설정·대화는 exe 옆 `nila_data` 폴더에 저장됩니다. · Put it in any folder; data is kept in `nila_data` next to it.
@@ -38,8 +38,8 @@
 
 | 내 Mac · Your Mac | 받을 파일 · Download |
 |---|---|
-| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.9.2-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-1.9.2-macos-arm64.zip)** |
-| Intel Mac | [⬇ nila-1.9.2-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-1.9.2-macos-x64.zip) |
+| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.9.3-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-1.9.3-macos-arm64.zip)** |
+| Intel Mac | [⬇ nila-1.9.3-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-1.9.3-macos-x64.zip) |
 
 > 내 Mac 확인 ·  메뉴 → **이 Mac에 관하여** → `칩: Apple M…` 이면 Apple Silicon, `프로세서: Intel…` 이면 Intel
 > Check:  menu → **About This Mac** — `Chip: Apple M…` = Apple Silicon, `Processor: Intel…` = Intel
@@ -155,6 +155,11 @@ Gemini 계정 로그인은 Node.js가 없으면 휴대용 Node.js를 자동으�
 ---
 
 ## Version history · 버전 기록
+
+### v1.9.3 (2026-12-08)
+
+- 버그 수정: 모델이 다른 도구 이름(Bash·WebFetch 등)을 불러 실패하던 문제 수정
+- 기능 추가: 현재 날짜·시각·요일을 알려 주는 도구 추가
 
 ### v1.9.2 (2026-12-08)
 

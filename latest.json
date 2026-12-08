@@ -1,31 +1,30 @@
 {
-  "version": "1.9.2",
+  "version": "1.9.3",
   "date": "2026-12-08",
   "notes": [
-    "버그 수정: LLM 설정 창의 크기·위치와 화면이 흔들리던 문제 수정",
-    "기능 개선: 서비스를 고르면 그 서비스의 모델을 수집해 버튼 목록으로 표시",
-    "버그 수정: Claude Code 모델 목록에 Fable 추가"
+    "버그 수정: 모델이 다른 도구 이름(Bash·WebFetch 등)을 불러 실패하던 문제 수정",
+    "기능 추가: 현재 날짜·시각·요일을 알려 주는 도구 추가"
   ],
   "assets": {
     "darwin-amd64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-1.9.2-macos-x64.zip",
-      "sha256": "7050f8221b1c4ba1864afa2cad7d973ce67dd05a9ca7d8f1a4a378b80bc2fe9a",
-      "size": 4821702
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-1.9.3-macos-x64.zip",
+      "sha256": "092468a8708ca2a9dabd41686395917dfa5faabdcf5cf92fbda16b6be1f3836a",
+      "size": 4827052
     },
     "darwin-arm64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-1.9.2-macos-arm64.zip",
-      "sha256": "52a416fcdaac77af712bbd7cab545e3ea450724ad1b9ba37bcb0093cf0dd3d8f",
-      "size": 4487533
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-1.9.3-macos-arm64.zip",
+      "sha256": "04c2c02adb8f55af24562d1376dedb1ccba39d64cdd1a4385e656019c96466f9",
+      "size": 4494546
     },
     "windows-amd64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-windows-x64.exe",
-      "sha256": "2bd296f167efcd0ea6db985f25fa70ee28c86ec1fb239f0e100ed3b1f05da43a",
-      "size": 11340288
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-windows-x64.exe",
+      "sha256": "bcf1fed1c3bb3be2a1161515edf6575a8315fe1ddcd4c9bb880be6877a6651da",
+      "size": 11365376
     },
     "windows-arm64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.2/nila-windows-arm64.exe",
-      "sha256": "cd33e1cf902a9d540c1e87f10edbae571c2df155dc34ec291c7a19b78020005e",
-      "size": 10378752
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.3/nila-windows-arm64.exe",
+      "sha256": "9012d813479ae7999dd52b04ff8ed9598298b7f98d86094406bbe2de907dee3e",
+      "size": 10400768
     }
   }
 }
