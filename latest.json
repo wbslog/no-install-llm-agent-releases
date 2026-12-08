@@ -1,31 +1,31 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "date": "2026-12-08",
   "notes": [
-    "기능 개선: Claude Code·Codex는 PC에 설치된 CLI와 구독 계정으로만 연결 (API 키 방식 제거)",
-    "기능 추가: PC에 설치된 CLI 자동 감지와 한 번에 연결 추가",
-    "기능 개선: 기존 Claude·ChatGPT API 키 연결은 CLI 연결로 자동 전환"
+    "기능 추가: GitHub Copilot·Kiro·Cursor(Grok Build)·Warp·Antigravity CLI 연결 (실험적)",
+    "기능 추가: 서비스 선택 시 요금제 표시 (공식 요금 페이지에서 실시간 확인)",
+    "기능 추가: CLI 연결의 구독 한도·남은 사용량 표시 (Claude Code·Codex 등)"
   ],
   "assets": {
     "darwin-amd64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-1.8.0-macos-x64.zip",
-      "sha256": "8766d3c077a569dac9facd7a2cd464b099c8884b703b27a0a9fbcc765f3daca2",
-      "size": 4766228
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-1.9.0-macos-x64.zip",
+      "sha256": "664bc4518b4e4c769b1edb726a012df362a778dcfeeb091a58c42d3da430d964",
+      "size": 4810573
     },
     "darwin-arm64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-1.8.0-macos-arm64.zip",
-      "sha256": "99da2ebdc25199b24156e655a8acd9c01e308bfacd4e6aaa3cde8aaede9cf908",
-      "size": 4436565
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-1.9.0-macos-arm64.zip",
+      "sha256": "d5b1174a3ec3f3d86f325961a24f68fa7c08bce71ddf12827de19f2f5228a3f0",
+      "size": 4476936
     },
     "windows-amd64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-windows-x64.exe",
-      "sha256": "102e82cb675c66da6ab27b1b5f7a15bcf124f9eb463f715e40fe92e051d69098",
-      "size": 11201024
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-windows-x64.exe",
+      "sha256": "6f6a0b83d5cfb184aa88a5ea5fead18da841e8cf172406a2720a1a7e7f4a096d",
+      "size": 11314176
     },
     "windows-arm64": {
-      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-windows-arm64.exe",
-      "sha256": "b26df744ab25661ff532a86eb8d3c45371d30046df8c9f9f99e7a1b8758ed54d",
-      "size": 10250240
+      "url": "https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-windows-arm64.exe",
+      "sha256": "af1db5acb0122b3ba79d3173fb199446bfbd95c54426d63855b6e7efcaebba25",
+      "size": 10353664
     }
   }
 }

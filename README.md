@@ -7,7 +7,7 @@
 **One file. Any LLM. Your whole PC.**
 **파일 하나로, 원하는 LLM으로, 내 PC의 실제 작업까지.**
 
-`v1.8.0` · 2026-12-08 · Windows x64 / ARM64 · macOS Apple Silicon / Intel
+`v1.9.0` · 2026-12-08 · Windows x64 / ARM64 · macOS Apple Silicon / Intel
 
 </div>
 
@@ -23,8 +23,8 @@
 
 | 내 PC · Your PC | 받을 파일 · Download |
 |---|---|
-| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-windows-x64.exe)** |
-| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-windows-arm64.exe) |
+| **일반 PC (Intel / AMD) — 대부분 여기** · Most PCs | **[⬇ nila-windows-x64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-windows-x64.exe)** |
+| ARM PC (Snapdragon 등) | [⬇ nila-windows-arm64.exe](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-windows-arm64.exe) |
 
 1. **다운로드** — 위 링크를 눌러 exe를 받습니다. · Download the exe.
 2. **원하는 폴더에 저장** — 바탕 화면, 문서, USB 어디든 됩니다. 설정·대화는 exe 옆 `nila_data` 폴더에 저장됩니다. · Put it in any folder; data is kept in `nila_data` next to it.
@@ -38,8 +38,8 @@
 
 | 내 Mac · Your Mac | 받을 파일 · Download |
 |---|---|
-| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.8.0-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-1.8.0-macos-arm64.zip)** |
-| Intel Mac | [⬇ nila-1.8.0-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.8.0/nila-1.8.0-macos-x64.zip) |
+| **Apple Silicon (M1 ~ M4) — 2020년 말 이후 Mac 대부분** | **[⬇ nila-1.9.0-macos-arm64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-1.9.0-macos-arm64.zip)** |
+| Intel Mac | [⬇ nila-1.9.0-macos-x64.zip](https://raw.githubusercontent.com/wbslog/no-install-llm-agent-releases/main/releases/v1.9.0/nila-1.9.0-macos-x64.zip) |
 
 > 내 Mac 확인 ·  메뉴 → **이 Mac에 관하여** → `칩: Apple M…` 이면 Apple Silicon, `프로세서: Intel…` 이면 Intel
 > Check:  menu → **About This Mac** — `Chip: Apple M…` = Apple Silicon, `Processor: Intel…` = Intel
@@ -77,8 +77,8 @@ analyzes documents and images, browses the web, and runs commands — with you i
 
 ### Why nila
 - **Truly portable** — one ~10 MB file. Settings, chats, memory and backups live in a `nila_data` folder next to it. Copy the folder to a USB stick and your agent comes with you.
-- **Bring your own model** — your own server through an OpenAI-compatible API (Ollama, LM Studio, vLLM, …), Claude Code and Codex through the CLI installed on your PC, or Gemini. Register several connections and switch with `/model` in the middle of a conversation — the context carries over.
-- **Use your subscription, not an API key** — Claude Code and Codex connect only through the official CLI installed on your PC and your subscription account. nila finds an installed CLI automatically (and keeps its login), or installs one for you; the CLI holds the token and nila never sees your password.
+- **Bring your own model** — your own server through an OpenAI-compatible API (Ollama, LM Studio, vLLM, …), Claude Code, Codex, GitHub Copilot, Kiro, Cursor (Grok Build), Warp and Antigravity through the CLI installed on your PC, or Gemini. Register several connections and switch with `/model` in the middle of a conversation — the context carries over.
+- **Use your subscription, not an API key** — Claude Code and Codex connect only through the official CLI installed on your PC and your subscription account. nila finds an installed CLI automatically (and keeps its login), or installs one for you; the CLI holds the token and nila never sees your password. Plan prices are shown next to each service (checked live against the official pricing page), and the remaining subscription allowance is shown when the CLI reports it.
 - **Real work on your PC** — list, read, write, patch, move, copy and delete files anywhere (relative to a work folder or by absolute path), run PowerShell / shell commands, open files in their default app.
 - **Built-in document & image tools** — read Excel / Word / PowerPoint, view and analyze images through your model, crop / resize / rotate / overlay images — without Python, Office or Photoshop.
 - **Web & news** — fetch any page like a real browser, extract exactly what you need with CSS selectors or table extraction, and search five major Korean business outlets through Google News RSS for any time window.
@@ -114,8 +114,8 @@ Account login for Gemini downloads a portable Node.js automatically if none is i
 
 ### 이런 점이 다릅니다
 - **진짜 포터블** — 약 10MB 파일 하나. 설정·대화·기억·백업은 옆의 `nila_data` 폴더에 저장되어, 폴더째 USB로 옮기면 그대로 이어서 씁니다.
-- **원하는 LLM 연결** — 사내·자체 LLM(Ollama, LM Studio, vLLM 등)은 OpenAI 호환 API로, Claude Code·Codex는 PC에 설치된 CLI로, 그리고 Gemini. 여러 연결을 등록해 두고 대화 도중 `/model`로 바꿔도 **맥락이 그대로 이어집니다**.
-- **API 키 없이 구독 계정으로** — Claude Code·Codex는 **PC에 설치된 공식 CLI와 구독 계정으로만** 연결합니다. 이미 설치·로그인된 CLI는 자동으로 찾아 그대로 쓰고, 없으면 nila가 대신 설치합니다. 인증 토큰은 공식 CLI가 보관하며, **nila는 비밀번호를 보지도 저장하지도 않습니다.**
+- **원하는 LLM 연결** — 사내·자체 LLM(Ollama, LM Studio, vLLM 등)은 OpenAI 호환 API로, Claude Code·Codex·GitHub Copilot·Kiro·Cursor(Grok Build)·Warp·Antigravity는 PC에 설치된 CLI로, 그리고 Gemini. 여러 연결을 등록해 두고 대화 도중 `/model`로 바꿔도 **맥락이 그대로 이어집니다**.
+- **API 키 없이 구독 계정으로** — Claude Code·Codex는 **PC에 설치된 공식 CLI와 구독 계정으로만** 연결합니다. 이미 설치·로그인된 CLI는 자동으로 찾아 그대로 쓰고, 없으면 nila가 대신 설치합니다. 인증 토큰은 공식 CLI가 보관하며, **nila는 비밀번호를 보지도 저장하지도 않습니다.** 서비스를 고르면 요금제 표(공식 요금 페이지에서 실시간 확인)가 함께 나오고, CLI가 알려 주는 서비스는 남은 구독 한도도 표시합니다.
 - **PC에서 실제로 일하는 에이전트** — 작업 폴더 기준 또는 절대 경로로 PC 어디든 파일 조회·작성·부분 수정·이동·복사·삭제, PowerShell/셸 명령 실행, 기본 프로그램으로 열기.
 - **문서·이미지 도구 내장** — 엑셀·워드·파워포인트 읽기, 이미지 분석(연결한 모델로 전송), 자르기·크기·회전·투명도·여러 장 오버레이 합성까지 **Python·Office·포토샵 없이** 처리합니다.
 - **웹·뉴스 조사** — 실제 브라우저처럼 페이지를 가져와 본문·링크·CSS 선택자로 특정 태그·표만 추출. 매일경제·머니투데이·이데일리·파이낸셜뉴스·한국경제를 Google News RSS로 언론사별 검색해 "최근 N일" 기사를 요약·보고합니다.
@@ -155,6 +155,12 @@ Gemini 계정 로그인은 Node.js가 없으면 휴대용 Node.js를 자동으�
 ---
 
 ## Version history · 버전 기록
+
+### v1.9.0 (2026-12-08)
+
+- 기능 추가: GitHub Copilot·Kiro·Cursor(Grok Build)·Warp·Antigravity CLI 연결 (실험적)
+- 기능 추가: 서비스 선택 시 요금제 표시 (공식 요금 페이지에서 실시간 확인)
+- 기능 추가: CLI 연결의 구독 한도·남은 사용량 표시 (Claude Code·Codex 등)
 
 ### v1.8.0 (2026-12-08)
 
